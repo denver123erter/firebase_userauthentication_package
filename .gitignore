@@ -1,0 +1,12 @@
+# Android build artifacts
+build/
+.gradle/
+.idea/
+*.iml
+local.properties
+.DS_Store
+firebase-auth-module/build/
+app/build/
+captures/
+.externalNativeBuild
+.cxx
